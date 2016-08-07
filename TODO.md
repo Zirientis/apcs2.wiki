@@ -13,5 +13,5 @@ Some of these will have to be done together
 
 * Get game engine working cross-platform
 * Get game *client* working cross-platform
-* Add Travis integration for testing of builds
+* Add Travis and AppVeyor integration for testing of builds
 * *More items will be added here when we think of them*
