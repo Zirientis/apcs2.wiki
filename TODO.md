@@ -11,4 +11,7 @@ Some of these will have to be done together
 
 **Additional**
 
-* *Items will be added here when we think of them*
+* Get game engine working cross-platform
+* Get game *client* working cross-platform
+* Add Travis integration for testing of builds
+* *More items will be added here when we think of them*
